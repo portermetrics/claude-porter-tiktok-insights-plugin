@@ -1,0 +1,28 @@
+{
+  "name": "porter-tiktok-insights",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-tiktok-insights",
+      "displayName": "TikTok Insights by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Use TikTok Insights to compare organic videos by views, shares and comments. Find posts with unusually strong engagement relative to their reach.",
+      "category": "marketing",
+      "tags": [
+        "tiktok",
+        "tiktok-insights",
+        "organic-social",
+        "video-analytics",
+        "social-media-analytics",
+        "views"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-tiktok-insights-plugin"
+    }
+  ]
+}

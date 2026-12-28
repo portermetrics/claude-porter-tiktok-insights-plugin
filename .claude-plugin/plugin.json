@@ -1,0 +1,29 @@
+{
+  "name": "porter-tiktok-insights",
+  "displayName": "TikTok Insights by Porter Metrics",
+  "version": "0.1.0",
+  "license": "LicenseRef-Proprietary",
+  "description": "Use TikTok Insights to compare organic videos by views, shares and comments. Find posts with unusually strong engagement relative to their reach.",
+  "author": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com",
+    "email": "support@portermetrics.com"
+  },
+  "homepage": "https://mcp.portermetrics.com/install",
+  "repository": "https://github.com/portermetrics/claude-porter-tiktok-insights-plugin",
+  "keywords": [
+    "tiktok",
+    "tiktok-insights",
+    "organic-social",
+    "video-analytics",
+    "social-media-analytics",
+    "views",
+    "shares",
+    "comments"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://portermetrics.com/en/privacy-policy/",
+  "termsOfServiceUrl": "https://portermetrics.com/en/tos/",
+  "supportUrl": "https://help.portermetrics.com/",
+  "documentationUrl": "https://help.portermetrics.com/en/articles/180-how-to-connect-porter-to-claude-mcp"
+}
