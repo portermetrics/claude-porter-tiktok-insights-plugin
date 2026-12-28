@@ -22,7 +22,8 @@
         "views"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-tiktok-insights-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-tiktok-insights-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
