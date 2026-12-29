@@ -37,6 +37,6 @@
 
 Say plainly that TikTok's API does not expose it, name the closest supported path (draft
 instead of schedule, hide instead of delete, `query_data` instead of a 90-day window,
-`tiktok-ads` for paid promotion) and, if it is a recurring need, `request_feature`. Do not
+`tiktok-ads` for paid promotion). Do not
 try adjacent actions "just in case": there is no hidden action, and every write here is
 public the moment it succeeds.

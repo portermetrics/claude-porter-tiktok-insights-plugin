@@ -41,7 +41,7 @@ Redeeming the code binds the post to the ad account; TikTok exposes it afterward
 `tiktok_item_id` creative under an `AUTH_CODE` identity. Porter's `tiktok-ads` connector has
 **no action that redeems a code**: the advertiser pastes it once in TikTok Ads Manager
 (Assets → Creatives → Spark Ads posts → Apply for authorization) or the ops team does. After
-that, `tiktok_ads.identity_list` shows the identity and `tiktok_ads.ad_create` takes
+that, in the TikTok Ads plugin, `tiktok_ads.identity_list` shows the identity and `tiktok_ads.ad_create` takes
 `tiktok_item_id` = the post's `item_id` with that identity (`identity_type: AUTH_CODE`) —
 see the "identity requirement" guide (`get_knowledge`) and the master flow. Tell the user exactly that: the code
 is generated, the redemption step is theirs.
