@@ -1,7 +1,7 @@
 {
   "name": "porter-tiktok-insights",
   "displayName": "TikTok Insights by Porter Metrics",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "license": "LicenseRef-Proprietary",
   "description": "Use TikTok Insights to compare organic videos by views, shares and comments. Find posts with unusually strong engagement relative to their reach.",
   "author": {
